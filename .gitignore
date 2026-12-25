@@ -4,3 +4,5 @@
 *.mkv
 *.xml
 .venv/
+
+*.fcpxml
